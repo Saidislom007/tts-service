@@ -33,8 +33,8 @@ RUN apt-get update && apt-get install -y \
 # Python paketlarini build stage dan nusxalash
 COPY --from=builder /install /usr/local
 
-# App fayllarini nusxalash
+# App fayllarini nusxalash, lekin katta model fayllarini kirmasligi uchun .dockerignore ishlatish
 COPY app ./app
 
-# Railway default port 8080, shuning uchun portni shu qilamiz
+# Railway default port 8080
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8080"]
