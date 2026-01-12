@@ -1,6 +1,6 @@
 fastapi
 uvicorn[standard]
-TTS==0.22.0
-torch
-soundfile
 numpy
+soundfile
+TTS==0.22.0
+torch==2.1.2+cpu
